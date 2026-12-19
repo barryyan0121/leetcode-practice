@@ -29,7 +29,9 @@ class Solution:
 
 
 if __name__ == "__main__":
-    t1 = TreeNode(2, TreeNode(3, TreeNode(3), TreeNode(1)), TreeNode(1, None, TreeNode(1)))
+    t1 = TreeNode(
+        2, TreeNode(3, TreeNode(3), TreeNode(1)), TreeNode(1, None, TreeNode(1))
+    )
     t2 = TreeNode(
         2,
         TreeNode(1, TreeNode(1), TreeNode(3, None, TreeNode(1))),
