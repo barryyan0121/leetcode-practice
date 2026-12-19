@@ -16,7 +16,9 @@ class MajorityChecker:
             self._build(1, 0, self.n - 1)
 
     @staticmethod
-    def _merge(left_node: tuple[int, int], right_node: tuple[int, int]) -> tuple[int, int]:
+    def _merge(
+        left_node: tuple[int, int], right_node: tuple[int, int]
+    ) -> tuple[int, int]:
         v1, c1 = left_node
         v2, c2 = right_node
         if v1 == v2:
@@ -34,7 +36,9 @@ class MajorityChecker:
         self._build(node * 2 + 1, mid + 1, r)
         self.tree[node] = self._merge(self.tree[node * 2], self.tree[node * 2 + 1])
 
-    def _query_tree(self, node: int, l: int, r: int, ql: int, qr: int) -> tuple[int, int]:
+    def _query_tree(
+        self, node: int, l: int, r: int, ql: int, qr: int
+    ) -> tuple[int, int]:
         if ql <= l and r <= qr:
             return self.tree[node]
         mid = (l + r) // 2
