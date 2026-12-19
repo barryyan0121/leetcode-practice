@@ -13,19 +13,20 @@ class Solution:
             if bits & 1:
                 continue
             step = bits // 2
-            # Fix the lowest set bit i to avoid redundant transitions
-            lsb = mask & -mask
-            i = lsb.bit_length() - 1
-            rem = mask ^ lsb
             best = 0
-            cur = rem
-            while cur:
-                lsb2 = cur & -cur
-                j = lsb2.bit_length() - 1
-                val = dp[rem ^ lsb2] + step * g[i][j]
-                if val > best:
-                    best = val
-                cur ^= lsb2
+            cur_i = mask
+            while cur_i:
+                lsb_i = cur_i & -cur_i
+                i = lsb_i.bit_length() - 1
+                cur_i ^= lsb_i
+                cur_j = cur_i
+                while cur_j:
+                    lsb_j = cur_j & -cur_j
+                    j = lsb_j.bit_length() - 1
+                    cur_j ^= lsb_j
+                    val = dp[mask ^ lsb_i ^ lsb_j] + step * g[i][j]
+                    if val > best:
+                        best = val
             dp[mask] = best
         return dp[(1 << m) - 1]
 
