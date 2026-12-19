@@ -29,6 +29,8 @@ if __name__ == "__main__":
     for _, ((row_sum, col_sum), expected) in enumerate(test_cases):
         mat = Solution().restoreMatrix(row_sum, col_sum)
         row_ok = [sum(r) for r in mat] == row_sum
-        col_ok = [sum(mat[r][c] for r in range(len(mat))) for c in range(len(col_sum))] == col_sum
+        col_ok = [
+            sum(mat[r][c] for r in range(len(mat))) for c in range(len(col_sum))
+        ] == col_sum
         non_neg = all(val >= 0 for r in mat for val in r)
         assert (row_ok and col_ok and non_neg) == expected
