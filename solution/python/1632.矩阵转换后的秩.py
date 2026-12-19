@@ -36,9 +36,7 @@ class Solution:
             group_rank: dict[int, int] = defaultdict(int)
             for r, c in value_cells[val]:
                 root = find(r)
-                group_rank[root] = max(
-                    group_rank[root], row_max[r] + 1, col_max[c] + 1
-                )
+                group_rank[root] = max(group_rank[root], row_max[r] + 1, col_max[c] + 1)
 
             for r, c in value_cells[val]:
                 rk = group_rank[find(r)]

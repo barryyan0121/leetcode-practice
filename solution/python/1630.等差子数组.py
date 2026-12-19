@@ -9,9 +9,7 @@ class Solution:
         for left, right in zip(l, r):
             sub = sorted(nums[left : right + 1])
             diff = sub[1] - sub[0]
-            ans.append(
-                all(sub[i] - sub[i - 1] == diff for i in range(2, len(sub)))
-            )
+            ans.append(all(sub[i] - sub[i - 1] == diff for i in range(2, len(sub))))
         return ans
 
 
