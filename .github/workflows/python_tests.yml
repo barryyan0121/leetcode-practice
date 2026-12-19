@@ -3,6 +3,8 @@ name: Python LeetCode Tests
 on:
   push:
     branches: [master]
+  pull_request:
+    branches: [master]
 
   workflow_dispatch: # 允许手动触发
 
@@ -27,7 +29,7 @@ jobs:
 
       - name: Run LeetCode Tests
         run: |
-          mapfile -d '' files < <(git diff --name-only -z HEAD^ HEAD -- 'solution/python/*.py')
+          mapfile -d '' files < <(git diff --name-only --diff-filter=ACMR -z HEAD^ HEAD -- 'solution/python/*.py')
           if [ ${#files[@]} -eq 0 ]; then
             echo "No Python solution files changed; skipping solution tests."
             exit 0
