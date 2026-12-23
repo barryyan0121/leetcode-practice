@@ -28,5 +28,7 @@ if __name__ == "__main__":
         for dr, dc in ((-1, 0), (1, 0), (0, -1), (0, 1)):
             nr, nc = r + dr, c + dc
             if 0 <= nr < m and 0 <= nc < n:
-                assert val > mat[nr][nc], f"Test case {i} failed: ({r},{c}) is not a peak"
+                assert (
+                    val > mat[nr][nc]
+                ), f"Test case {i} failed: ({r},{c}) is not a peak"
     print("All test cases passed!")

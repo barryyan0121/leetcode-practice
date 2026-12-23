@@ -2,12 +2,16 @@
 
 
 class Solution:
-    def possibleToStamp(self, grid: list[list[int]], stampHeight: int, stampWidth: int) -> bool:
+    def possibleToStamp(
+        self, grid: list[list[int]], stampHeight: int, stampWidth: int
+    ) -> bool:
         m, n = len(grid), len(grid[0])
         pre = [[0] * (n + 1) for _ in range(m + 1)]
         for i in range(m):
             for j in range(n):
-                pre[i + 1][j + 1] = pre[i][j + 1] + pre[i + 1][j] - pre[i][j] + grid[i][j]
+                pre[i + 1][j + 1] = (
+                    pre[i][j + 1] + pre[i + 1][j] - pre[i][j] + grid[i][j]
+                )
 
         diff = [[0] * (n + 2) for _ in range(m + 2)]
         for i in range(m - stampHeight + 1):
@@ -30,10 +34,17 @@ class Solution:
 if __name__ == "__main__":
     sol = Solution()
     test_cases = [
-        ([[1, 0, 0, 0], [1, 0, 0, 0], [1, 0, 0, 0], [1, 0, 0, 0], [1, 0, 0, 0]], 4, 3, True),
+        (
+            [[1, 0, 0, 0], [1, 0, 0, 0], [1, 0, 0, 0], [1, 0, 0, 0], [1, 0, 0, 0]],
+            4,
+            3,
+            True,
+        ),
         ([[1, 0, 0, 0], [0, 1, 0, 0], [0, 0, 1, 0], [0, 0, 0, 1]], 2, 2, False),
     ]
     for i, (grid, h, w, expected) in enumerate(test_cases):
         result = sol.possibleToStamp(grid, h, w)
-        assert result == expected, f"Test case {i} failed: expected {expected}, got {result}"
+        assert (
+            result == expected
+        ), f"Test case {i} failed: expected {expected}, got {result}"
     print("All test cases passed!")

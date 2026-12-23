@@ -64,5 +64,7 @@ if __name__ == "__main__":
         tree = LockingTree(parent)
         for op, args, expected in ops:
             result = getattr(tree, op)(*args)
-            assert result == expected, f"Test case {i} op {op} failed: expected {expected}, got {result}"
+            assert (
+                result == expected
+            ), f"Test case {i} op {op} failed: expected {expected}, got {result}"
     print("All test cases passed!")

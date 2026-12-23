@@ -35,5 +35,7 @@ if __name__ == "__main__":
     ]
     for i, (n, edges, expected) in enumerate(test_cases):
         result = sol.countPairs(n, edges)
-        assert result == expected, f"Test case {i} failed: expected {expected}, got {result}"
+        assert (
+            result == expected
+        ), f"Test case {i} failed: expected {expected}, got {result}"
     print("All test cases passed!")

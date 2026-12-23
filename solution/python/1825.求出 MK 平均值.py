@@ -80,5 +80,7 @@ if __name__ == "__main__":
         obj = MKAverage(m, k)
         for op, args, expected in ops:
             result = getattr(obj, op)(*args)
-            assert result == expected, f"Test case {i} op {op} failed: expected {expected}, got {result}"
+            assert (
+                result == expected
+            ), f"Test case {i} op {op} failed: expected {expected}, got {result}"
     print("All test cases passed!")

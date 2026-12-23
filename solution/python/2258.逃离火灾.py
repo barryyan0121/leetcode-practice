@@ -19,7 +19,12 @@ class Solution:
             r, c = q.popleft()
             for dr, dc in ((-1, 0), (1, 0), (0, -1), (0, 1)):
                 nr, nc = r + dr, c + dc
-                if 0 <= nr < m and 0 <= nc < n and grid[nr][nc] == 0 and fire[nr][nc] == inf:
+                if (
+                    0 <= nr < m
+                    and 0 <= nc < n
+                    and grid[nr][nc] == 0
+                    and fire[nr][nc] == inf
+                ):
                     fire[nr][nc] = fire[r][c] + 1
                     q.append((nr, nc))
 
@@ -34,7 +39,12 @@ class Solution:
                 nt = t + 1
                 for dr, dc in ((-1, 0), (1, 0), (0, -1), (0, 1)):
                     nr, nc = r + dr, c + dc
-                    if 0 <= nr < m and 0 <= nc < n and grid[nr][nc] == 0 and not visited[nr][nc]:
+                    if (
+                        0 <= nr < m
+                        and 0 <= nc < n
+                        and grid[nr][nc] == 0
+                        and not visited[nr][nc]
+                    ):
                         if nr == m - 1 and nc == n - 1:
                             if nt <= fire[nr][nc]:
                                 return True
@@ -76,5 +86,7 @@ if __name__ == "__main__":
     ]
     for i, (grid, expected) in enumerate(test_cases):
         result = sol.maximumMinutes(grid)
-        assert result == expected, f"Test case {i} failed: expected {expected}, got {result}"
+        assert (
+            result == expected
+        ), f"Test case {i} failed: expected {expected}, got {result}"
     print("All test cases passed!")

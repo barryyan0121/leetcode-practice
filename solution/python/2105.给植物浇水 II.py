@@ -33,5 +33,7 @@ if __name__ == "__main__":
     ]
     for i, (plants, cap_a, cap_b, expected) in enumerate(test_cases):
         result = sol.minimumRefill(plants, cap_a, cap_b)
-        assert result == expected, f"Test case {i} failed: expected {expected}, got {result}"
+        assert (
+            result == expected
+        ), f"Test case {i} failed: expected {expected}, got {result}"
     print("All test cases passed!")

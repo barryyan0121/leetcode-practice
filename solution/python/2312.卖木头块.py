@@ -31,5 +31,7 @@ if __name__ == "__main__":
     ]
     for i, (m, n, prices, expected) in enumerate(test_cases):
         result = sol.sellingWood(m, n, prices)
-        assert result == expected, f"Test case {i} failed: expected {expected}, got {result}"
+        assert (
+            result == expected
+        ), f"Test case {i} failed: expected {expected}, got {result}"
     print("All test cases passed!")

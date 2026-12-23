@@ -3,7 +3,9 @@
 
 class Solution:
     def capitalizeTitle(self, title: str) -> str:
-        return " ".join(w.lower() if len(w) <= 2 else w.capitalize() for w in title.split())
+        return " ".join(
+            w.lower() if len(w) <= 2 else w.capitalize() for w in title.split()
+        )
 
 
 if __name__ == "__main__":
@@ -15,5 +17,7 @@ if __name__ == "__main__":
     ]
     for i, (title, expected) in enumerate(test_cases):
         result = sol.capitalizeTitle(title)
-        assert result == expected, f"Test case {i} failed: expected {expected}, got {result}"
+        assert (
+            result == expected
+        ), f"Test case {i} failed: expected {expected}, got {result}"
     print("All test cases passed!")

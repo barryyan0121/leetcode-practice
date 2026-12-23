@@ -48,5 +48,7 @@ if __name__ == "__main__":
         sp = StockPrice()
         for op, args, expected in ops:
             result = getattr(sp, op)(*args)
-            assert result == expected, f"Test case {i} op {op} failed: expected {expected}, got {result}"
+            assert (
+                result == expected
+            ), f"Test case {i} op {op} failed: expected {expected}, got {result}"
     print("All test cases passed!")

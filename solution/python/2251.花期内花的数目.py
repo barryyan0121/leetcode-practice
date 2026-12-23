@@ -4,7 +4,9 @@ from bisect import bisect_left, bisect_right
 
 
 class Solution:
-    def fullBloomFlowers(self, flowers: list[list[int]], people: list[int]) -> list[int]:
+    def fullBloomFlowers(
+        self, flowers: list[list[int]], people: list[int]
+    ) -> list[int]:
         starts = sorted(s for s, _ in flowers)
         ends = sorted(e for _, e in flowers)
         return [bisect_right(starts, t) - bisect_left(ends, t) for t in people]
@@ -18,5 +20,7 @@ if __name__ == "__main__":
     ]
     for i, (flowers, people, expected) in enumerate(test_cases):
         result = sol.fullBloomFlowers(flowers, people)
-        assert result == expected, f"Test case {i} failed: expected {expected}, got {result}"
+        assert (
+            result == expected
+        ), f"Test case {i} failed: expected {expected}, got {result}"
     print("All test cases passed!")

@@ -4,7 +4,9 @@
 class Solution:
     def timeRequiredToBuy(self, tickets: list[int], k: int) -> int:
         target = tickets[k]
-        return sum(min(t, target if i <= k else target - 1) for i, t in enumerate(tickets))
+        return sum(
+            min(t, target if i <= k else target - 1) for i, t in enumerate(tickets)
+        )
 
 
 if __name__ == "__main__":
@@ -15,5 +17,7 @@ if __name__ == "__main__":
     ]
     for i, (tickets, k, expected) in enumerate(test_cases):
         result = sol.timeRequiredToBuy(tickets, k)
-        assert result == expected, f"Test case {i} failed: expected {expected}, got {result}"
+        assert (
+            result == expected
+        ), f"Test case {i} failed: expected {expected}, got {result}"
     print("All test cases passed!")

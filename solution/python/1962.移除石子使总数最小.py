@@ -21,5 +21,7 @@ if __name__ == "__main__":
     ]
     for i, (piles, k, expected) in enumerate(test_cases):
         result = sol.minStoneSum(piles, k)
-        assert result == expected, f"Test case {i} failed: expected {expected}, got {result}"
+        assert (
+            result == expected
+        ), f"Test case {i} failed: expected {expected}, got {result}"
     print("All test cases passed!")

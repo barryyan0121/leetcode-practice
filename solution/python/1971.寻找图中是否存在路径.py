@@ -2,7 +2,9 @@
 
 
 class Solution:
-    def validPath(self, n: int, edges: list[list[int]], source: int, destination: int) -> bool:
+    def validPath(
+        self, n: int, edges: list[list[int]], source: int, destination: int
+    ) -> bool:
         parent = list(range(n))
 
         def find(x: int) -> int:
@@ -26,5 +28,7 @@ if __name__ == "__main__":
     ]
     for i, (n, edges, src, dst, expected) in enumerate(test_cases):
         result = sol.validPath(n, edges, src, dst)
-        assert result == expected, f"Test case {i} failed: expected {expected}, got {result}"
+        assert (
+            result == expected
+        ), f"Test case {i} failed: expected {expected}, got {result}"
     print("All test cases passed!")

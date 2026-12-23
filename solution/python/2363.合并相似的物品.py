@@ -4,7 +4,9 @@ from collections import Counter
 
 
 class Solution:
-    def mergeSimilarItems(self, items1: list[list[int]], items2: list[list[int]]) -> list[list[int]]:
+    def mergeSimilarItems(
+        self, items1: list[list[int]], items2: list[list[int]]
+    ) -> list[list[int]]:
         cnt: Counter[int] = Counter()
         for v, w in items1:
             cnt[v] += w
@@ -21,5 +23,7 @@ if __name__ == "__main__":
     ]
     for i, (items1, items2, expected) in enumerate(test_cases):
         result = sol.mergeSimilarItems(items1, items2)
-        assert result == expected, f"Test case {i} failed: expected {expected}, got {result}"
+        assert (
+            result == expected
+        ), f"Test case {i} failed: expected {expected}, got {result}"
     print("All test cases passed!")

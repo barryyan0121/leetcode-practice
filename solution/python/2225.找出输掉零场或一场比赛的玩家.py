@@ -16,12 +16,25 @@ if __name__ == "__main__":
     sol = Solution()
     test_cases = [
         (
-            [[1, 3], [2, 3], [3, 6], [5, 6], [5, 7], [4, 5], [4, 8], [4, 9], [10, 4], [10, 9]],
+            [
+                [1, 3],
+                [2, 3],
+                [3, 6],
+                [5, 6],
+                [5, 7],
+                [4, 5],
+                [4, 8],
+                [4, 9],
+                [10, 4],
+                [10, 9],
+            ],
             [[1, 2, 10], [4, 5, 7, 8]],
         ),
         ([[2, 3], [1, 3], [5, 4], [6, 4]], [[1, 2, 5, 6], []]),
     ]
     for i, (matches, expected) in enumerate(test_cases):
         result = sol.findWinners(matches)
-        assert result == expected, f"Test case {i} failed: expected {expected}, got {result}"
+        assert (
+            result == expected
+        ), f"Test case {i} failed: expected {expected}, got {result}"
     print("All test cases passed!")

@@ -4,7 +4,9 @@ from bisect import bisect_left
 
 
 class Solution:
-    def successfulPairs(self, spells: list[int], potions: list[int], success: int) -> list[int]:
+    def successfulPairs(
+        self, spells: list[int], potions: list[int], success: int
+    ) -> list[int]:
         potions.sort()
         m = len(potions)
         return [m - bisect_left(potions, (success + s - 1) // s) for s in spells]
@@ -18,5 +20,7 @@ if __name__ == "__main__":
     ]
     for i, (spells, potions, success, expected) in enumerate(test_cases):
         result = sol.successfulPairs(spells, potions[:], success)
-        assert result == expected, f"Test case {i} failed: expected {expected}, got {result}"
+        assert (
+            result == expected
+        ), f"Test case {i} failed: expected {expected}, got {result}"
     print("All test cases passed!")

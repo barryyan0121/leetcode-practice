@@ -23,5 +23,7 @@ if __name__ == "__main__":
     ]
     for i, (brackets, income, expected) in enumerate(test_cases):
         result = sol.calculateTax(brackets, income)
-        assert abs(result - expected) < 1e-5, f"Test case {i} failed: expected {expected}, got {result}"
+        assert (
+            abs(result - expected) < 1e-5
+        ), f"Test case {i} failed: expected {expected}, got {result}"
     print("All test cases passed!")

@@ -25,7 +25,13 @@ if __name__ == "__main__":
     ]
     for i, (final_sum, expected_len) in enumerate(test_cases):
         result = sol.maximumEvenSplit(final_sum)
-        assert len(result) == expected_len, f"Test case {i} failed: expected len {expected_len}, got {result}"
+        assert (
+            len(result) == expected_len
+        ), f"Test case {i} failed: expected len {expected_len}, got {result}"
         if expected_len > 0:
-            assert sum(result) == final_sum and len(set(result)) == len(result) and all(x > 0 and x % 2 == 0 for x in result)
+            assert (
+                sum(result) == final_sum
+                and len(set(result)) == len(result)
+                and all(x > 0 and x % 2 == 0 for x in result)
+            )
     print("All test cases passed!")

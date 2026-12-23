@@ -2,7 +2,9 @@
 
 
 class Solution:
-    def smallestMissingValueSubtree(self, parents: list[int], nums: list[int]) -> list[int]:
+    def smallestMissingValueSubtree(
+        self, parents: list[int], nums: list[int]
+    ) -> list[int]:
         n = len(parents)
         ans = [1] * n
         if 1 not in nums:
@@ -43,5 +45,7 @@ if __name__ == "__main__":
     ]
     for i, (parents, nums, expected) in enumerate(test_cases):
         result = sol.smallestMissingValueSubtree(parents, nums)
-        assert result == expected, f"Test case {i} failed: expected {expected}, got {result}"
+        assert (
+            result == expected
+        ), f"Test case {i} failed: expected {expected}, got {result}"
     print("All test cases passed!")

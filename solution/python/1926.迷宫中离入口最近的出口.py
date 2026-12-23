@@ -13,7 +13,12 @@ class Solution:
             r, c, d = q.popleft()
             for dr, dc in ((-1, 0), (1, 0), (0, -1), (0, 1)):
                 nr, nc = r + dr, c + dc
-                if 0 <= nr < m and 0 <= nc < n and maze[nr][nc] == "." and (nr, nc) not in visited:
+                if (
+                    0 <= nr < m
+                    and 0 <= nc < n
+                    and maze[nr][nc] == "."
+                    and (nr, nc) not in visited
+                ):
                     if nr == 0 or nr == m - 1 or nc == 0 or nc == n - 1:
                         return d + 1
                     visited.add((nr, nc))
@@ -30,5 +35,7 @@ if __name__ == "__main__":
     ]
     for i, (maze, entrance, expected) in enumerate(test_cases):
         result = sol.nearestExit(maze, entrance)
-        assert result == expected, f"Test case {i} failed: expected {expected}, got {result}"
+        assert (
+            result == expected
+        ), f"Test case {i} failed: expected {expected}, got {result}"
     print("All test cases passed!")

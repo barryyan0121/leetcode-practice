@@ -43,5 +43,7 @@ if __name__ == "__main__":
         ci = CountIntervals()
         for op, args, expected in ops:
             result = getattr(ci, op)(*args)
-            assert result == expected, f"Test case {i} op {op} failed: expected {expected}, got {result}"
+            assert (
+                result == expected
+            ), f"Test case {i} op {op} failed: expected {expected}, got {result}"
     print("All test cases passed!")

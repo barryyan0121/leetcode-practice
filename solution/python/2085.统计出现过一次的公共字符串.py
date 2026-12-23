@@ -18,5 +18,7 @@ if __name__ == "__main__":
     ]
     for i, (w1, w2, expected) in enumerate(test_cases):
         result = sol.countWords(w1, w2)
-        assert result == expected, f"Test case {i} failed: expected {expected}, got {result}"
+        assert (
+            result == expected
+        ), f"Test case {i} failed: expected {expected}, got {result}"
     print("All test cases passed!")

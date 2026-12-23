@@ -36,5 +36,7 @@ if __name__ == "__main__":
     ]
     for i, (edges, n1, n2, expected) in enumerate(test_cases):
         result = sol.closestMeetingNode(edges, n1, n2)
-        assert result == expected, f"Test case {i} failed: expected {expected}, got {result}"
+        assert (
+            result == expected
+        ), f"Test case {i} failed: expected {expected}, got {result}"
     print("All test cases passed!")

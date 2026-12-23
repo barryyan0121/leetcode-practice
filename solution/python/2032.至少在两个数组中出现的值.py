@@ -2,7 +2,9 @@
 
 
 class Solution:
-    def twoOutOfThree(self, nums1: list[int], nums2: list[int], nums3: list[int]) -> list[int]:
+    def twoOutOfThree(
+        self, nums1: list[int], nums2: list[int], nums3: list[int]
+    ) -> list[int]:
         s1, s2, s3 = set(nums1), set(nums2), set(nums3)
         return list((s1 & s2) | (s2 & s3) | (s1 & s3))
 
@@ -16,5 +18,7 @@ if __name__ == "__main__":
     ]
     for i, (n1, n2, n3, expected) in enumerate(test_cases):
         result = set(sol.twoOutOfThree(n1, n2, n3))
-        assert result == expected, f"Test case {i} failed: expected {expected}, got {result}"
+        assert (
+            result == expected
+        ), f"Test case {i} failed: expected {expected}, got {result}"
     print("All test cases passed!")

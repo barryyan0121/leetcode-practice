@@ -5,7 +5,11 @@ class Solution:
     def minMaxGame(self, nums: list[int]) -> int:
         while len(nums) > 1:
             nums = [
-                min(nums[2 * i], nums[2 * i + 1]) if i % 2 == 0 else max(nums[2 * i], nums[2 * i + 1])
+                (
+                    min(nums[2 * i], nums[2 * i + 1])
+                    if i % 2 == 0
+                    else max(nums[2 * i], nums[2 * i + 1])
+                )
                 for i in range(len(nums) // 2)
             ]
         return nums[0]
@@ -19,5 +23,7 @@ if __name__ == "__main__":
     ]
     for i, (nums, expected) in enumerate(test_cases):
         result = sol.minMaxGame(nums)
-        assert result == expected, f"Test case {i} failed: expected {expected}, got {result}"
+        assert (
+            result == expected
+        ), f"Test case {i} failed: expected {expected}, got {result}"
     print("All test cases passed!")
