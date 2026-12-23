@@ -17,5 +17,7 @@ if __name__ == "__main__":
     ]
     for idx, (s, expected) in enumerate(test_cases):
         result = sol.reverseByType(s)
-        assert result == expected, f"Case {idx} failed: got {result}, expected {expected}"
+        assert (
+            result == expected
+        ), f"Case {idx} failed: got {result}, expected {expected}"
     print("All test cases passed!")

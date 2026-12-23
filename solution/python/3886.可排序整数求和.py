@@ -8,7 +8,7 @@ class Solution:
         n = len(nums)
 
         def is_sortable(k: int) -> bool:
-            prev_max = -10**18
+            prev_max = -(10**18)
             for start in range(0, n, k):
                 end = start + k
                 desc = 0
@@ -50,5 +50,7 @@ if __name__ == "__main__":
     ]
     for idx, (nums, expected) in enumerate(test_cases):
         result = sol.sortableIntegers(nums)
-        assert result == expected, f"Case {idx} failed: got {result}, expected {expected}"
+        assert (
+            result == expected
+        ), f"Case {idx} failed: got {result}, expected {expected}"
     print("All test cases passed!")

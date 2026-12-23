@@ -42,5 +42,7 @@ if __name__ == "__main__":
     ]
     for idx, (n, edges, expected) in enumerate(test_cases):
         result = sol.numberOfEdgesAdded(n, edges)
-        assert result == expected, f"Case {idx} failed: got {result}, expected {expected}"
+        assert (
+            result == expected
+        ), f"Case {idx} failed: got {result}, expected {expected}"
     print("All test cases passed!")

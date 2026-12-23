@@ -48,5 +48,7 @@ if __name__ == "__main__":
         mgr = EventManager(events)
         for op_name, args, expected in ops:
             result = getattr(mgr, op_name)(*args)
-            assert result == expected, f"Case {idx} op {op_name}{args} failed: got {result}, expected {expected}"
+            assert (
+                result == expected
+            ), f"Case {idx} op {op_name}{args} failed: got {result}, expected {expected}"
     print("All test cases passed!")
