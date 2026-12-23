@@ -4,7 +4,9 @@ from collections import Counter
 
 
 class Solution:
-    def countPairs(self, n: int, edges: list[list[int]], queries: list[int]) -> list[int]:
+    def countPairs(
+        self, n: int, edges: list[list[int]], queries: list[int]
+    ) -> list[int]:
         deg = [0] * (n + 1)
         shared: Counter[tuple[int, int]] = Counter()
         for u, v in edges:
@@ -45,5 +47,7 @@ if __name__ == "__main__":
     ]
     for i, (n, edges, queries, expected) in enumerate(test_cases):
         result = sol.countPairs(n, edges, queries)
-        assert result == expected, f"Test case {i} failed: expected {expected}, got {result}"
+        assert (
+            result == expected
+        ), f"Test case {i} failed: expected {expected}, got {result}"
     print("All test cases passed!")

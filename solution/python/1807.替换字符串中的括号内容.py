@@ -22,11 +22,17 @@ class Solution:
 if __name__ == "__main__":
     sol = Solution()
     test_cases = [
-        ("(name)is(age)yearsold", [["name", "bob"], ["age", "two"]], "bobistwoyearsold"),
+        (
+            "(name)is(age)yearsold",
+            [["name", "bob"], ["age", "two"]],
+            "bobistwoyearsold",
+        ),
         ("hi(name)", [["a", "b"]], "hi?"),
         ("(a)(a)(a)aaa", [["a", "yes"]], "yesyesyesaaa"),
     ]
     for i, (s, knowledge, expected) in enumerate(test_cases):
         result = sol.evaluate(s, knowledge)
-        assert result == expected, f"Test case {i} failed: expected {expected}, got {result}"
+        assert (
+            result == expected
+        ), f"Test case {i} failed: expected {expected}, got {result}"
     print("All test cases passed!")

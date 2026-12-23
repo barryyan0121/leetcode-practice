@@ -36,5 +36,7 @@ if __name__ == "__main__":
         mgr = AuthenticationManager(ttl)
         for op, args, expected in ops:
             result = getattr(mgr, op)(*args)
-            assert result == expected, f"Test case {i} op {op} failed: expected {expected}, got {result}"
+            assert (
+                result == expected
+            ), f"Test case {i} op {op} failed: expected {expected}, got {result}"
     print("All test cases passed!")

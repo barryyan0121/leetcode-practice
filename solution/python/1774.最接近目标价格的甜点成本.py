@@ -2,7 +2,9 @@
 
 
 class Solution:
-    def closestCost(self, baseCosts: list[int], toppingCosts: list[int], target: int) -> int:
+    def closestCost(
+        self, baseCosts: list[int], toppingCosts: list[int], target: int
+    ) -> int:
         ans = baseCosts[0]
 
         def dfs(idx: int, cur: int) -> None:
@@ -32,5 +34,7 @@ if __name__ == "__main__":
     ]
     for i, (base_costs, topping_costs, target, expected) in enumerate(test_cases):
         result = sol.closestCost(base_costs, topping_costs, target)
-        assert result == expected, f"Test case {i} failed: expected {expected}, got {result}"
+        assert (
+            result == expected
+        ), f"Test case {i} failed: expected {expected}, got {result}"
     print("All test cases passed!")

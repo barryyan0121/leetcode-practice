@@ -23,5 +23,7 @@ if __name__ == "__main__":
     ]
     for i, (x, y, points, expected) in enumerate(test_cases):
         result = sol.nearestValidPoint(x, y, points)
-        assert result == expected, f"Test case {i} failed: expected {expected}, got {result}"
+        assert (
+            result == expected
+        ), f"Test case {i} failed: expected {expected}, got {result}"
     print("All test cases passed!")

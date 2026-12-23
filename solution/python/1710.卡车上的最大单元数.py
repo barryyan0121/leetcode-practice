@@ -22,5 +22,7 @@ if __name__ == "__main__":
     ]
     for i, (box_types, truck_size, expected) in enumerate(test_cases):
         result = sol.maximumUnits([b[:] for b in box_types], truck_size)
-        assert result == expected, f"Test case {i} failed: expected {expected}, got {result}"
+        assert (
+            result == expected
+        ), f"Test case {i} failed: expected {expected}, got {result}"
     print("All test cases passed!")

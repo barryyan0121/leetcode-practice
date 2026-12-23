@@ -34,5 +34,7 @@ if __name__ == "__main__":
     ]
     for i, (nums, k, expected) in enumerate(test_cases):
         result = sol.minMoves(nums, k)
-        assert result == expected, f"Test case {i} failed: expected {expected}, got {result}"
+        assert (
+            result == expected
+        ), f"Test case {i} failed: expected {expected}, got {result}"
     print("All test cases passed!")

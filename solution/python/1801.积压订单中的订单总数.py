@@ -42,5 +42,7 @@ if __name__ == "__main__":
     ]
     for i, (orders, expected) in enumerate(test_cases):
         result = sol.getNumberOfBacklogOrders(orders)
-        assert result == expected, f"Test case {i} failed: expected {expected}, got {result}"
+        assert (
+            result == expected
+        ), f"Test case {i} failed: expected {expected}, got {result}"
     print("All test cases passed!")

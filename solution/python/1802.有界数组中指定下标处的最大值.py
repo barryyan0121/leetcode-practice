@@ -32,5 +32,7 @@ if __name__ == "__main__":
     ]
     for i, (n, index, max_sum, expected) in enumerate(test_cases):
         result = sol.maxValue(n, index, max_sum)
-        assert result == expected, f"Test case {i} failed: expected {expected}, got {result}"
+        assert (
+            result == expected
+        ), f"Test case {i} failed: expected {expected}, got {result}"
     print("All test cases passed!")

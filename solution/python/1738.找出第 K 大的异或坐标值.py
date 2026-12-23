@@ -8,7 +8,12 @@ class Solution:
         vals: list[int] = []
         for i in range(1, m + 1):
             for j in range(1, n + 1):
-                val = pre[i - 1][j] ^ pre[i][j - 1] ^ pre[i - 1][j - 1] ^ matrix[i - 1][j - 1]
+                val = (
+                    pre[i - 1][j]
+                    ^ pre[i][j - 1]
+                    ^ pre[i - 1][j - 1]
+                    ^ matrix[i - 1][j - 1]
+                )
                 pre[i][j] = val
                 vals.append(val)
         vals.sort(reverse=True)
@@ -24,5 +29,7 @@ if __name__ == "__main__":
     ]
     for i, (matrix, k, expected) in enumerate(test_cases):
         result = sol.kthLargestValue(matrix, k)
-        assert result == expected, f"Test case {i} failed: expected {expected}, got {result}"
+        assert (
+            result == expected
+        ), f"Test case {i} failed: expected {expected}, got {result}"
     print("All test cases passed!")
