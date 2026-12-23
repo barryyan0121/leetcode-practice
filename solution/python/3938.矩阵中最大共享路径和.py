@@ -5,10 +5,10 @@ class Solution:
     def maxScore(self, grid: list[list[int]]) -> int:
         m = len(grid)
         n = len(grid[0])
-        ans = -10**18
+        ans = -(10**18)
 
         def max_subarray_len2(arr: list[int]) -> int:
-            best = -10**18
+            best = -(10**18)
             prev_best = arr[0]
             for i in range(1, len(arr)):
                 cur = prev_best + arr[i]

@@ -2,9 +2,7 @@
 
 
 class Solution:
-    def minEnergy(
-        self, n: int, brightness: int, intervals: list[list[int]]
-    ) -> int:
+    def minEnergy(self, n: int, brightness: int, intervals: list[list[int]]) -> int:
         bulbs = (brightness + 2) // 3
         intervals.sort()
         total_time = 0
