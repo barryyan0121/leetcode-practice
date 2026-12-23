@@ -47,7 +47,11 @@ class Solution:
                 if (mask >> bit) & 1:
                     d = bit + 1
                     half_digits.extend([d] * (d // 2))
-            if total_len > s_len and best != float("inf") and total_len > len(str(int(best))):
+            if (
+                total_len > s_len
+                and best != float("inf")
+                and total_len > len(str(int(best)))
+            ):
                 continue
             generate(half_digits, odd_digit)
 
@@ -62,5 +66,7 @@ if __name__ == "__main__":
     ]
     for idx, (n, expected) in enumerate(test_cases):
         result = solution.specialPalindrome(n)
-        assert result == expected, f"Case {idx} failed: expected {expected}, got {result}"
+        assert (
+            result == expected
+        ), f"Case {idx} failed: expected {expected}, got {result}"
     print("All tests passed!")

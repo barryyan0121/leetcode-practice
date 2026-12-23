@@ -2,9 +2,7 @@
 
 
 class Solution:
-    def xorAfterQueries(
-        self, nums: list[int], queries: list[list[int]]
-    ) -> int:
+    def xorAfterQueries(self, nums: list[int], queries: list[list[int]]) -> int:
         mod = 10**9 + 7
         for l, r, k, v in queries:
             idx = l
@@ -25,5 +23,7 @@ if __name__ == "__main__":
     ]
     for idx, (nums, queries, expected) in enumerate(test_cases):
         result = solution.xorAfterQueries(nums[:], queries)
-        assert result == expected, f"Case {idx} failed: expected {expected}, got {result}"
+        assert (
+            result == expected
+        ), f"Case {idx} failed: expected {expected}, got {result}"
     print("All tests passed!")

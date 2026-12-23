@@ -2,9 +2,7 @@
 
 
 class Solution:
-    def maxProfit(
-        self, prices: list[int], strategy: list[int], k: int
-    ) -> int:
+    def maxProfit(self, prices: list[int], strategy: list[int], k: int) -> int:
         n = len(prices)
         half = k // 2
         base = sum(p * s for p, s in zip(prices, strategy))
@@ -34,5 +32,7 @@ if __name__ == "__main__":
     ]
     for idx, (prices, strategy, k, expected) in enumerate(test_cases):
         result = solution.maxProfit(prices, strategy, k)
-        assert result == expected, f"Case {idx} failed: expected {expected}, got {result}"
+        assert (
+            result == expected
+        ), f"Case {idx} failed: expected {expected}, got {result}"
     print("All tests passed!")

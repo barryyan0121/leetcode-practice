@@ -4,9 +4,7 @@ from bisect import bisect_left, bisect_right
 
 
 class Solution:
-    def maxWalls(
-        self, robots: list[int], distance: list[int], walls: list[int]
-    ) -> int:
+    def maxWalls(self, robots: list[int], distance: list[int], walls: list[int]) -> int:
         pairs = sorted(zip(robots, distance))
         walls.sort()
         n = len(pairs)
@@ -56,5 +54,7 @@ if __name__ == "__main__":
     ]
     for idx, (robots, distance, walls, expected) in enumerate(test_cases):
         result = solution.maxWalls(robots[:], distance[:], walls[:])
-        assert result == expected, f"Case {idx} failed: expected {expected}, got {result}"
+        assert (
+            result == expected
+        ), f"Case {idx} failed: expected {expected}, got {result}"
     print("All tests passed!")
