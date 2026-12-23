@@ -42,5 +42,7 @@ if __name__ == "__main__":
     ]
     for idx, (s, order, k, expected) in enumerate(test_cases):
         result = solution.minTime(s, order, k)
-        assert result == expected, f"Case {idx} failed: expected {expected}, got {result}"
+        assert (
+            result == expected
+        ), f"Case {idx} failed: expected {expected}, got {result}"
     print("All tests passed!")

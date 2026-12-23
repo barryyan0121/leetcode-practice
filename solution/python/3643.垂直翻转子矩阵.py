@@ -34,5 +34,7 @@ if __name__ == "__main__":
     ]
     for idx, (grid, x, y, k, expected) in enumerate(test_cases):
         result = solution.reverseSubmatrix([r[:] for r in grid], x, y, k)
-        assert result == expected, f"Case {idx} failed: expected {expected}, got {result}"
+        assert (
+            result == expected
+        ), f"Case {idx} failed: expected {expected}, got {result}"
     print("All tests passed!")

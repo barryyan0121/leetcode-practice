@@ -68,5 +68,7 @@ if __name__ == "__main__":
     ]
     for idx, (n, edges, label, expected) in enumerate(test_cases):
         result = solution.maxLen(n, edges, label)
-        assert result == expected, f"Case {idx} failed: expected {expected}, got {result}"
+        assert (
+            result == expected
+        ), f"Case {idx} failed: expected {expected}, got {result}"
     print("All tests passed!")

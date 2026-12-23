@@ -22,5 +22,7 @@ if __name__ == "__main__":
     ]
     for idx, (weight, expected) in enumerate(test_cases):
         result = solution.maxBalancedShipments(weight)
-        assert result == expected, f"Case {idx} failed: expected {expected}, got {result}"
+        assert (
+            result == expected
+        ), f"Case {idx} failed: expected {expected}, got {result}"
     print("All tests passed!")

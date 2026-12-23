@@ -34,5 +34,7 @@ if __name__ == "__main__":
     ]
     for idx, (n, edges, k, expected) in enumerate(test_cases):
         result = solution.minCost(n, [e[:] for e in edges], k)
-        assert result == expected, f"Case {idx} failed: expected {expected}, got {result}"
+        assert (
+            result == expected
+        ), f"Case {idx} failed: expected {expected}, got {result}"
     print("All tests passed!")
