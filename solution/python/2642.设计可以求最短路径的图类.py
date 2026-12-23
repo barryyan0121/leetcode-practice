@@ -50,7 +50,9 @@ if __name__ == "__main__":
         for op, args, expected in ops:
             if op == "shortestPath":
                 result = graph.shortestPath(*args)
-                assert result == expected, f"Case {idx} failed: expected {expected}, got {result}"
+                assert (
+                    result == expected
+                ), f"Case {idx} failed: expected {expected}, got {result}"
             else:
                 graph.addEdge(*args)
     print("All tests passed!")

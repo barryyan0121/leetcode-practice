@@ -21,5 +21,7 @@ if __name__ == "__main__":
     ]
     for i, (time, expected) in enumerate(test_cases):
         result = sol.countTime(time)
-        assert result == expected, f"Test case {i} failed: expected {expected}, got {result}"
+        assert (
+            result == expected
+        ), f"Test case {i} failed: expected {expected}, got {result}"
     print("All test cases passed!")

@@ -3,7 +3,11 @@
 
 class Solution:
     def minNumberOfHours(
-        self, initialEnergy: int, initialExperience: int, energy: list[int], experience: list[int]
+        self,
+        initialEnergy: int,
+        initialExperience: int,
+        energy: list[int],
+        experience: list[int],
     ) -> int:
         ans = max(0, sum(energy) + 1 - initialEnergy)
         exp = initialExperience
@@ -24,5 +28,7 @@ if __name__ == "__main__":
     ]
     for i, (ie, ix, en, ex, expected) in enumerate(test_cases):
         result = sol.minNumberOfHours(ie, ix, en, ex)
-        assert result == expected, f"Test case {i} failed: expected {expected}, got {result}"
+        assert (
+            result == expected
+        ), f"Test case {i} failed: expected {expected}, got {result}"
     print("All test cases passed!")

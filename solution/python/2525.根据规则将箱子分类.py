@@ -3,10 +3,7 @@
 
 class Solution:
     def categorizeBox(self, length: int, width: int, height: int, mass: int) -> str:
-        bulky = (
-            max(length, width, height) >= 10**4
-            or length * width * height >= 10**9
-        )
+        bulky = max(length, width, height) >= 10**4 or length * width * height >= 10**9
         heavy = mass >= 100
         if bulky and heavy:
             return "Both"
@@ -25,5 +22,7 @@ if __name__ == "__main__":
     ]
     for i, (l, w, h, m, expected) in enumerate(test_cases):
         result = sol.categorizeBox(l, w, h, m)
-        assert result == expected, f"Test case {i} failed: expected {expected}, got {result}"
+        assert (
+            result == expected
+        ), f"Test case {i} failed: expected {expected}, got {result}"
     print("All test cases passed!")

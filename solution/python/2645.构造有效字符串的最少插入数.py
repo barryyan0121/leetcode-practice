@@ -19,5 +19,7 @@ if __name__ == "__main__":
     ]
     for idx, (word, expected) in enumerate(test_cases):
         result = solution.addMinimum(word)
-        assert result == expected, f"Case {idx} failed: expected {expected}, got {result}"
+        assert (
+            result == expected
+        ), f"Case {idx} failed: expected {expected}, got {result}"
     print("All tests passed!")

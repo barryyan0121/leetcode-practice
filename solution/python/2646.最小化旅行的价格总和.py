@@ -16,6 +16,7 @@ class Solution:
 
         cnt = [0] * n
         for start, end in trips:
+
             def find_path(u: int, p: int) -> bool:
                 if u == end:
                     cnt[u] += 1
@@ -55,5 +56,7 @@ if __name__ == "__main__":
     ]
     for idx, (n, edges, price, trips, expected) in enumerate(test_cases):
         result = solution.minimumTotalPrice(n, edges, price, trips)
-        assert result == expected, f"Case {idx} failed: expected {expected}, got {result}"
+        assert (
+            result == expected
+        ), f"Case {idx} failed: expected {expected}, got {result}"
     print("All tests passed!")

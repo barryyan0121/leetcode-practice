@@ -9,7 +9,9 @@ class Solution:
     ) -> list[int]:
         pairs = sorted(zip(nums1, nums2), reverse=True)
         ans = [-1] * len(queries)
-        stack: list[tuple[int, int]] = []  # (y, x + y), y strictly inc, x+y strictly dec
+        stack: list[tuple[int, int]] = (
+            []
+        )  # (y, x + y), y strictly inc, x+y strictly dec
         j = 0
         for q_idx, (x, y) in sorted(
             enumerate(queries), key=lambda item: item[1][0], reverse=True
@@ -37,5 +39,7 @@ if __name__ == "__main__":
     ]
     for idx, (nums1, nums2, queries, expected) in enumerate(test_cases):
         result = solution.maximumSumQueries(nums1, nums2, queries)
-        assert result == expected, f"Case {idx} failed: expected {expected}, got {result}"
+        assert (
+            result == expected
+        ), f"Case {idx} failed: expected {expected}, got {result}"
     print("All tests passed!")

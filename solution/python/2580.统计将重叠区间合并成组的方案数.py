@@ -23,5 +23,7 @@ if __name__ == "__main__":
     ]
     for idx, (ranges, expected) in enumerate(test_cases):
         result = solution.countWays([r[:] for r in ranges])
-        assert result == expected, f"Case {idx} failed: expected {expected}, got {result}"
+        assert (
+            result == expected
+        ), f"Case {idx} failed: expected {expected}, got {result}"
     print("All tests passed!")

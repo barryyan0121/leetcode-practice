@@ -5,7 +5,10 @@ class Solution:
     def largestLocal(self, grid: list[list[int]]) -> list[list[int]]:
         n = len(grid)
         return [
-            [max(grid[r][c] for r in range(i, i + 3) for c in range(j, j + 3)) for j in range(n - 2)]
+            [
+                max(grid[r][c] for r in range(i, i + 3) for c in range(j, j + 3))
+                for j in range(n - 2)
+            ]
             for i in range(n - 2)
         ]
 
@@ -27,5 +30,7 @@ if __name__ == "__main__":
     ]
     for i, (grid, expected) in enumerate(test_cases):
         result = sol.largestLocal(grid)
-        assert result == expected, f"Test case {i} failed: expected {expected}, got {result}"
+        assert (
+            result == expected
+        ), f"Test case {i} failed: expected {expected}, got {result}"
     print("All test cases passed!")

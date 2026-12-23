@@ -19,5 +19,7 @@ if __name__ == "__main__":
     ]
     for idx, (words, left, right, expected) in enumerate(test_cases):
         result = solution.vowelStrings(words, left, right)
-        assert result == expected, f"Case {idx} failed: expected {expected}, got {result}"
+        assert (
+            result == expected
+        ), f"Case {idx} failed: expected {expected}, got {result}"
     print("All tests passed!")

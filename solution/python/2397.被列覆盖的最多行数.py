@@ -24,5 +24,7 @@ if __name__ == "__main__":
     ]
     for i, (matrix, num_select, expected) in enumerate(test_cases):
         result = sol.maximumRows(matrix, num_select)
-        assert result == expected, f"Test case {i} failed: expected {expected}, got {result}"
+        assert (
+            result == expected
+        ), f"Test case {i} failed: expected {expected}, got {result}"
     print("All test cases passed!")

@@ -18,5 +18,7 @@ if __name__ == "__main__":
     ]
     for idx, (nums1, nums2, expected) in enumerate(test_cases):
         result = solution.minNumber(nums1, nums2)
-        assert result == expected, f"Case {idx} failed: expected {expected}, got {result}"
+        assert (
+            result == expected
+        ), f"Case {idx} failed: expected {expected}, got {result}"
     print("All tests passed!")

@@ -14,5 +14,7 @@ if __name__ == "__main__":
     ]
     for i, (c, expected) in enumerate(test_cases):
         result = sol.convertTemperature(c)
-        assert all(abs(a - b) < 1e-5 for a, b in zip(result, expected)), f"Test case {i} failed"
+        assert all(
+            abs(a - b) < 1e-5 for a, b in zip(result, expected)
+        ), f"Test case {i} failed"
     print("All test cases passed!")

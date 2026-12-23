@@ -58,5 +58,7 @@ if __name__ == "__main__":
     ]
     for idx, (nums1, nums2, queries, expected) in enumerate(test_cases):
         result = solution.handleQuery(nums1, nums2, queries)
-        assert result == expected, f"Case {idx} failed: expected {expected}, got {result}"
+        assert (
+            result == expected
+        ), f"Case {idx} failed: expected {expected}, got {result}"
     print("All tests passed!")

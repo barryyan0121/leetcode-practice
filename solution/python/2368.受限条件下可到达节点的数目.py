@@ -2,7 +2,9 @@
 
 
 class Solution:
-    def reachableNodes(self, n: int, edges: list[list[int]], restricted: list[int]) -> int:
+    def reachableNodes(
+        self, n: int, edges: list[list[int]], restricted: list[int]
+    ) -> int:
         blocked = set(restricted)
         adj: list[list[int]] = [[] for _ in range(n)]
         for u, v in edges:
@@ -32,5 +34,7 @@ if __name__ == "__main__":
     ]
     for i, (n, edges, restricted, expected) in enumerate(test_cases):
         result = sol.reachableNodes(n, edges, restricted)
-        assert result == expected, f"Test case {i} failed: expected {expected}, got {result}"
+        assert (
+            result == expected
+        ), f"Test case {i} failed: expected {expected}, got {result}"
     print("All test cases passed!")

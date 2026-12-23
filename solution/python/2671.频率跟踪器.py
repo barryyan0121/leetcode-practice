@@ -52,5 +52,7 @@ if __name__ == "__main__":
                 ft.deleteOne(arg)
             else:
                 result = ft.hasFrequency(arg)
-                assert result == expected, f"Case {idx} failed: expected {expected}, got {result}"
+                assert (
+                    result == expected
+                ), f"Case {idx} failed: expected {expected}, got {result}"
     print("All tests passed!")

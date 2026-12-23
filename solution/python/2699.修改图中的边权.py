@@ -83,5 +83,7 @@ if __name__ == "__main__":
                     if d + w < dist[v]:
                         dist[v] = d + w
                         heapq.heappush(pq, (d + w, v))
-            assert dist[dst] == target, f"Case {idx} failed: shortest path {dist[dst]} != {target}"
+            assert (
+                dist[dst] == target
+            ), f"Case {idx} failed: shortest path {dist[dst]} != {target}"
     print("All tests passed!")

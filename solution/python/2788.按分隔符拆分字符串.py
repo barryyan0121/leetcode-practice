@@ -9,11 +9,17 @@ class Solution:
 if __name__ == "__main__":
     solution = Solution()
     test_cases = [
-        (["one.two.three", "four.five", "six"], ".", ["one", "two", "three", "four", "five", "six"]),
+        (
+            ["one.two.three", "four.five", "six"],
+            ".",
+            ["one", "two", "three", "four", "five", "six"],
+        ),
         (["$easy$", "$problem$"], "$", ["easy", "problem"]),
         (["|||"], "|", []),
     ]
     for idx, (words, separator, expected) in enumerate(test_cases):
         result = solution.splitWordsBySeparator(words, separator)
-        assert result == expected, f"Case {idx} failed: expected {expected}, got {result}"
+        assert (
+            result == expected
+        ), f"Case {idx} failed: expected {expected}, got {result}"
     print("All tests passed!")

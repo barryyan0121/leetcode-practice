@@ -65,5 +65,7 @@ if __name__ == "__main__":
     ]
     for idx, (vals, k, expected) in enumerate(test_cases):
         result = solution.kthLargestLevelSum(build_tree(vals), k)
-        assert result == expected, f"Case {idx} failed: expected {expected}, got {result}"
+        assert (
+            result == expected
+        ), f"Case {idx} failed: expected {expected}, got {result}"
     print("All tests passed!")

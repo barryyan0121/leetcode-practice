@@ -53,7 +53,11 @@ def _level_order(root: TreeNode | None) -> list[int]:
 
 if __name__ == "__main__":
     sol = Solution()
-    t1 = TreeNode(2, TreeNode(3, TreeNode(8), TreeNode(13)), TreeNode(5, TreeNode(21), TreeNode(34)))
+    t1 = TreeNode(
+        2,
+        TreeNode(3, TreeNode(8), TreeNode(13)),
+        TreeNode(5, TreeNode(21), TreeNode(34)),
+    )
     t2 = TreeNode(7, TreeNode(13), TreeNode(11))
     test_cases = [
         (t1, [2, 5, 3, 8, 13, 21, 34]),
@@ -61,5 +65,7 @@ if __name__ == "__main__":
     ]
     for i, (root, expected) in enumerate(test_cases):
         result = _level_order(sol.reverseOddLevels(root))
-        assert result == expected, f"Test case {i} failed: expected {expected}, got {result}"
+        assert (
+            result == expected
+        ), f"Test case {i} failed: expected {expected}, got {result}"
     print("All test cases passed!")

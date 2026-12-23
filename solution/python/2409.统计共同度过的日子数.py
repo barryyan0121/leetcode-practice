@@ -24,5 +24,7 @@ if __name__ == "__main__":
     ]
     for i, (aa, la, ab, lb, expected) in enumerate(test_cases):
         result = sol.countDaysTogether(aa, la, ab, lb)
-        assert result == expected, f"Test case {i} failed: expected {expected}, got {result}"
+        assert (
+            result == expected
+        ), f"Test case {i} failed: expected {expected}, got {result}"
     print("All test cases passed!")
