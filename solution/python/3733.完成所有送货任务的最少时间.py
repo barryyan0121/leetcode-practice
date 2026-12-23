@@ -10,11 +10,7 @@ class Solution:
         l = lcm(r1, r2)
 
         def ok(t: int) -> bool:
-            return (
-                t - t // r1 >= d1
-                and t - t // r2 >= d2
-                and t - t // l >= d1 + d2
-            )
+            return t - t // r1 >= d1 and t - t // r2 >= d2 and t - t // l >= d1 + d2
 
         lo, hi = d1 + d2, (d1 + d2) * 2 + 10
         while not ok(hi):

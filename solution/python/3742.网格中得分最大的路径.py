@@ -4,7 +4,7 @@
 class Solution:
     def maxPathScore(self, grid: list[list[int]], k: int) -> int:
         m, n = len(grid), len(grid[0])
-        neg = -10**9
+        neg = -(10**9)
         max_k = min(k, m + n - 1)
         prev = [[neg] * (max_k + 1) for _ in range(n)]
 
