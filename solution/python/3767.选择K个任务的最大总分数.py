@@ -2,13 +2,9 @@
 
 
 class Solution:
-    def maxPoints(
-        self, technique1: list[int], technique2: list[int], k: int
-    ) -> int:
+    def maxPoints(self, technique1: list[int], technique2: list[int], k: int) -> int:
         base = sum(technique2)
-        diffs = sorted(
-            (a - b for a, b in zip(technique1, technique2)), reverse=True
-        )
+        diffs = sorted((a - b for a, b in zip(technique1, technique2)), reverse=True)
         total = base + sum(diffs[:k])
         for d in diffs[k:]:
             if d > 0:
@@ -27,5 +23,7 @@ if __name__ == "__main__":
     ]
     for idx, (t1, t2, k, expected) in enumerate(test_cases):
         result = sol.maxPoints(t1, t2, k)
-        assert result == expected, f"Case {idx} failed: got {result}, expected {expected}"
+        assert (
+            result == expected
+        ), f"Case {idx} failed: got {result}, expected {expected}"
     print("All test cases passed!")

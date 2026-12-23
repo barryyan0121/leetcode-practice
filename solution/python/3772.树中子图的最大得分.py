@@ -49,5 +49,7 @@ if __name__ == "__main__":
     ]
     for idx, (n, edges, good, expected) in enumerate(test_cases):
         result = sol.maxSubgraphScore(n, edges, good)
-        assert result == expected, f"Case {idx} failed: got {result}, expected {expected}"
+        assert (
+            result == expected
+        ), f"Case {idx} failed: got {result}, expected {expected}"
     print("All test cases passed!")

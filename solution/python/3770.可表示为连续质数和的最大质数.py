@@ -12,9 +12,7 @@ class Solution:
         is_prime[0] = is_prime[1] = 0
         for i in range(2, isqrt(n) + 1):
             if is_prime[i]:
-                is_prime[i * i : n + 1 : i] = bytearray(
-                    len(range(i * i, n + 1, i))
-                )
+                is_prime[i * i : n + 1 : i] = bytearray(len(range(i * i, n + 1, i)))
 
         ans = 0
         prefix = 0
@@ -39,5 +37,7 @@ if __name__ == "__main__":
     ]
     for idx, (n, expected) in enumerate(test_cases):
         result = sol.largestPrime(n)
-        assert result == expected, f"Case {idx} failed: got {result}, expected {expected}"
+        assert (
+            result == expected
+        ), f"Case {idx} failed: got {result}, expected {expected}"
     print("All test cases passed!")
