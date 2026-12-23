@@ -4,9 +4,7 @@ from collections import deque
 
 
 class Solution:
-    def colorGrid(
-        self, n: int, m: int, sources: list[list[int]]
-    ) -> list[list[int]]:
+    def colorGrid(self, n: int, m: int, sources: list[list[int]]) -> list[list[int]]:
         grid = [[0] * m for _ in range(n)]
         sources.sort(key=lambda x: -x[2])
         q: deque[tuple[int, int]] = deque()

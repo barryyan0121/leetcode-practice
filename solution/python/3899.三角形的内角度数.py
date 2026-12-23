@@ -28,5 +28,7 @@ if __name__ == "__main__":
         result = sol.internalAngles(sides)
         assert len(result) == len(expected), f"Case {idx} length mismatch"
         for r, e in zip(result, expected):
-            assert abs(r - e) < 1e-5, f"Case {idx} failed: got {result}, expected {expected}"
+            assert (
+                abs(r - e) < 1e-5
+            ), f"Case {idx} failed: got {result}, expected {expected}"
     print("All test cases passed!")
