@@ -4,9 +4,7 @@ from collections import defaultdict
 
 
 class Solution:
-    def sumOfAncestors(
-        self, n: int, edges: list[list[int]], nums: list[int]
-    ) -> int:
+    def sumOfAncestors(self, n: int, edges: list[list[int]], nums: list[int]) -> int:
         mx = max(nums)
         spf = list(range(mx + 1))
         for i in range(2, int(mx**0.5) + 1):
