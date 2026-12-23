@@ -32,5 +32,7 @@ if __name__ == "__main__":
             assert res == [-1, -1], f"Case {idx} failed: expected [-1, -1], got {res}"
         else:
             i, j = res
-            assert abs(i - j) >= idiff and abs(nums[i] - nums[j]) >= vdiff, f"Case {idx} invalid: {res}"
+            assert (
+                abs(i - j) >= idiff and abs(nums[i] - nums[j]) >= vdiff
+            ), f"Case {idx} invalid: {res}"
     print("All tests passed!")

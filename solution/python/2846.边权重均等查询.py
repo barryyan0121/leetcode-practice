@@ -72,12 +72,22 @@ if __name__ == "__main__":
         ),
         (
             8,
-            [[1, 2, 6], [1, 3, 4], [2, 4, 6], [2, 5, 3], [3, 6, 6], [3, 0, 8], [7, 0, 2]],
+            [
+                [1, 2, 6],
+                [1, 3, 4],
+                [2, 4, 6],
+                [2, 5, 3],
+                [3, 6, 6],
+                [3, 0, 8],
+                [7, 0, 2],
+            ],
             [[4, 6], [0, 4], [6, 5], [7, 4]],
             [1, 2, 2, 3],
         ),
     ]
     for idx, (n, edges, queries, expected) in enumerate(test_cases):
         result = solution.minOperationsQueries(n, edges, queries)
-        assert result == expected, f"Case {idx} failed: expected {expected}, got {result}"
+        assert (
+            result == expected
+        ), f"Case {idx} failed: expected {expected}, got {result}"
     print("All tests passed!")

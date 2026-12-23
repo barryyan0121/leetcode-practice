@@ -35,7 +35,11 @@ if __name__ == "__main__":
         (3, 2, 15, [[1, 1, 1], [1, 1, 10]], [0, 0, 100], [1, 2, 3], 5),
         (2, 3, 10, [[2, 1], [1, 2], [1, 1]], [1, 1], [5, 5], 2),
     ]
-    for idx, (n, k, budget, composition, stock, cost, expected) in enumerate(test_cases):
+    for idx, (n, k, budget, composition, stock, cost, expected) in enumerate(
+        test_cases
+    ):
         result = solution.maxNumberOfAlloys(n, k, budget, composition, stock, cost)
-        assert result == expected, f"Case {idx} failed: expected {expected}, got {result}"
+        assert (
+            result == expected
+        ), f"Case {idx} failed: expected {expected}, got {result}"
     print("All tests passed!")

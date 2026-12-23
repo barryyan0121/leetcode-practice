@@ -48,5 +48,7 @@ if __name__ == "__main__":
     ]
     for idx, (edges1, edges2, expected) in enumerate(test_cases):
         result = solution.maxTargetNodes(edges1, edges2)
-        assert result == expected, f"Case {idx} failed: expected {expected}, got {result}"
+        assert (
+            result == expected
+        ), f"Case {idx} failed: expected {expected}, got {result}"
     print("All tests passed!")

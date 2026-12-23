@@ -46,5 +46,7 @@ if __name__ == "__main__":
     ]
     for idx, (vals, expected) in enumerate(test_cases):
         result = to_list(solution.insertGreatestCommonDivisors(build_list(vals)))
-        assert result == expected, f"Case {idx} failed: expected {expected}, got {result}"
+        assert (
+            result == expected
+        ), f"Case {idx} failed: expected {expected}, got {result}"
     print("All tests passed!")

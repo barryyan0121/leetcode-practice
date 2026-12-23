@@ -18,5 +18,7 @@ if __name__ == "__main__":
     ]
     for idx, (batteryPercentages, expected) in enumerate(test_cases):
         result = solution.countTestedDevices(batteryPercentages)
-        assert result == expected, f"Case {idx} failed: expected {expected}, got {result}"
+        assert (
+            result == expected
+        ), f"Case {idx} failed: expected {expected}, got {result}"
     print("All tests passed!")
