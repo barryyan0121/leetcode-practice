@@ -3599,7 +3599,7 @@
 | 3961 | 设备评分的最大和 | [Python](./solution/python/3961.设备评分的最大和.py) |  2026-12-24 10:07:35 |
 | 3962 | 至多 K 次交换后最大子数组和 | [Python](./solution/python/3962.至多%20K%20次交换后最大子数组和.py) |  2026-08-11 05:00:07 |
 | 3963 | 构造恰好一条路径的网格 | [Python](./solution/python/3963.构造恰好一条路径的网格.py) |  2026-12-24 10:07:35 |
-| 3964 | 照亮道路的最少灯泡数 | [Python](./solution/python/3964.照亮道路的最少灯泡数.py) |  2026-12-24 10:07:35 |
+| 3964 | 照亮道路的最少灯泡数 | [Python](./solution/python/3964.照亮道路的最少灯泡数.py) |  2026-12-24 10:18:41 |
 | 3965 | 完成任务的最少结束时间 I | [Python](./solution/python/3965.完成任务的最少结束时间%20I.py) |  2026-08-13 18:42:33 |
 | 3966 | 统计范围内的好整数 | [Python](./solution/python/3966.统计范围内的好整数.py) |  2026-12-24 10:07:35 |
 | 3968 | 所有移动完成后的最大曼哈顿距离 | [Python](./solution/python/3968.所有移动完成后的最大曼哈顿距离.py) |  2026-08-13 18:39:37 |
@@ -3612,13 +3612,26 @@
 | 3977 | 有限电量到达目标节点的最少时间 | [Python](./solution/python/3977.有限电量到达目标节点的最少时间.py) |  2026-12-24 10:08:48 |
 | 3978 | 唯一中间元素 | [Python](./solution/python/3978.唯一中间元素.py) |  2026-08-13 18:39:37 |
 | 3979 | 最大有效数对和 | [Python](./solution/python/3979.最大有效数对和.py) |  2026-08-13 18:39:37 |
+| 3980 | 变换二进制字符串的最少操作次数 | [Python](./solution/python/3980.变换二进制字符串的最少操作次数.py) |  2026-12-24 10:18:41 |
+| 3981 | 统计从两个字符串形成目标字符串的不同方案数 | [Python](./solution/python/3981.统计从两个字符串形成目标字符串的不同方案数.py) |  2026-12-24 10:18:41 |
 | 3982 | 最大数字范围的整数之和 | [Python](./solution/python/3982.最大数字范围的整数之和.py) |  2026-08-13 18:39:37 |
+| 3983 | 一次替换后的子序列 | [Python](./solution/python/3983.一次替换后的子序列.py) |  2026-12-24 10:18:41 |
+| 3984 | 可整除游戏 | [Python](./solution/python/3984.可整除游戏.py) |  2026-12-24 10:19:49 |
+| 3985 | 回文子数组求和 | [Python](./solution/python/3985.回文子数组求和.py) |  2026-12-24 10:19:49 |
 | 3986 | Number of Elapsed Seconds Between Two Times | [Python](./solution/python/3986.Number%20of%20Elapsed%20Seconds%20Between%20Two%20Times.py) |  2026-08-13 18:48:00 |
+| 3987 | 处理所有元素的成本 | [Python](./solution/python/3987.处理所有元素的成本.py) |  2026-12-24 10:18:41 |
+| 3988 | 创建一个恰好有 K 条路径的网格图 I | [Python](./solution/python/3988.创建一个恰好有%20K%20条路径的网格图%20I.py) |  2026-12-24 10:19:49 |
 | 3989 | Maximum Consistent Columns in a Grid | [Python](./solution/python/3989.Maximum%20Consistent%20Columns%20in%20a%20Grid.py) |  2026-08-13 18:48:00 |
 | 3991 | 使用前缀反转对数组进行排序 | [Python](./solution/python/3991.使用前缀反转对数组进行排序.py) |  2026-08-06 02:15:02 |
 | 3992 | Rearrange String to Avoid Character Pair | [Python](./solution/python/3992.Rearrange%20String%20to%20Avoid%20Character%20Pair.py) |  2026-08-13 18:48:00 |
 | 3993 | Maximum Value of an Alternating Sequence | [Python](./solution/python/3993.Maximum%20Value%20of%20an%20Alternating%20Sequence.py) |  2026-08-13 18:48:00 |
+| 3994 | 划分数组的最少相邻交换次数 | [Python](./solution/python/3994.划分数组的最少相邻交换次数.py) |  2026-12-24 10:18:41 |
+| 3995 | 转换字符串的最小成本 III | [Python](./solution/python/3995.转换字符串的最小成本%20III.py) |  2026-12-24 10:18:41 |
 | 3996 | Even Number of Knight Moves | [Python](./solution/python/3996.Even%20Number%20of%20Knight%20Moves.py) |  2026-08-13 18:48:00 |
+| 3997 | 统计二叉树中支配节点的数量 | [Python](./solution/python/3997.统计二叉树中支配节点的数量.py) |  2026-12-24 10:18:41 |
+| 3998 | 使用子序列排序转换二进制字符串 | [Python](./solution/python/3998.使用子序列排序转换二进制字符串.py) |  2026-12-24 10:18:41 |
+| 3999 | 字符串变换后的最少分组数 | [Python](./solution/python/3999.字符串变换后的最少分组数.py) |  2026-12-24 10:18:41 |
+| 4000 | 给定数位和的最大整数 | [Python](./solution/python/4000.给定数位和的最大整数.py) |  2026-12-24 10:18:41 |
 | 4001 | 聚合两个时间序列 | [Python](./solution/python/4001.聚合两个时间序列.py) |  2026-08-06 08:34:04 |
 | 4002 | 统计有效序列数目 | [Python](./solution/python/4002.统计有效序列数目.py) |  2026-08-05 17:47:37 |
 | 4003 | 交替方向的最小路径代价 III | [Python](./solution/python/4003.交替方向的最小路径代价%20III.py) |  2026-08-06 02:24:13 |
@@ -3632,6 +3645,8 @@
 | 4011 | 按奇偶比统计子数组 I | [Python](./solution/python/4011.按奇偶比统计子数组%20I.py) |  2026-08-06 02:15:02 |
 | 4012 | 统计每个班次结束后的未完成任务数 | [Python](./solution/python/4012.统计每个班次结束后的未完成任务数.py) |  2026-08-13 18:48:43 |
 | 4013 | 按奇偶比统计子数组 II | [Python](./solution/python/4013.按奇偶比统计子数组%20II.py) |  2026-08-13 18:48:43 |
+| 4014 | 应用折扣后的最低总价 | [Python](./solution/python/4014.应用折扣后的最低总价.py) |  2026-12-24 10:18:41 |
+| 4015 | 树的加权和 | [Python](./solution/python/4015.树的加权和.py) |  2026-12-24 10:18:41 |
 | 4016 | 两个不重叠子正方形的最大面积 | [Python](./solution/python/4016.两个不重叠子正方形的最大面积.py) |  2026-08-13 18:48:43 |
 | 100690 | 字符串变换后的最少分组数 | [Python](./solution/python/100690.字符串变换后的最少分组数.py) |  2026-07-19 12:09:25 |
 | 100773 | 使用子序列排序转换二进制字符串 | [Python](./solution/python/100773.使用子序列排序转换二进制字符串.py) |  2026-07-19 12:09:25 |
