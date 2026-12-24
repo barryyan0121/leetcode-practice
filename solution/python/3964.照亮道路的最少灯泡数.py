@@ -34,7 +34,7 @@ if __name__ == "__main__":
     test_cases = [
         ([0, 0, 0, 0], 2),
         ([0, 0, 0, 2, 0], 1),
-        ([1, 0, 0], 0),
+        ([1, 0, 0], 1),
     ]
     for idx, (lights, expected) in enumerate(test_cases):
         result = sol.minLights(lights)
