@@ -25,7 +25,7 @@ class Solution:
         if not prime_pos:
             return (-min(nums) * 2) % mod
 
-        best_diff = -10**30
+        best_diff = -(10**30)
         best_k = 2
         for p, pos in prime_pos.items():
             cur = nums[pos[0]]

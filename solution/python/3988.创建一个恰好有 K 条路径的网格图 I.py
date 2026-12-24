@@ -60,5 +60,7 @@ if __name__ == "__main__":
                     dp[i][j] = (dp[i - 1][j] if i > 0 else 0) + (
                         dp[i][j - 1] if j > 0 else 0
                     )
-            assert dp[m - 1][n - 1] == k, f"Case {idx} got {dp[m-1][n-1]} paths, expected {k}"
+            assert (
+                dp[m - 1][n - 1] == k
+            ), f"Case {idx} got {dp[m-1][n-1]} paths, expected {k}"
     print("All test cases passed!")

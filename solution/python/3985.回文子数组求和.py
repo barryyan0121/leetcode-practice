@@ -23,7 +23,11 @@ class Solution:
         for i in range(m):
             if i < right:
                 p[i] = min(right - i, p[2 * center - i])
-            while i - p[i] - 1 >= 0 and i + p[i] + 1 < m and t[i - p[i] - 1] == t[i + p[i] + 1]:
+            while (
+                i - p[i] - 1 >= 0
+                and i + p[i] + 1 < m
+                and t[i - p[i] - 1] == t[i + p[i] + 1]
+            ):
                 p[i] += 1
             if i + p[i] > right:
                 center = i
