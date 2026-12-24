@@ -5,7 +5,7 @@ from typing import List
 
 class Solution:
     def maxSubarraySum(self, nums: List[int], k: int) -> int:
-        neg_inf = -10**30
+        neg_inf = -(10**30)
 
         def best_for(fn) -> int:
             dp0 = neg_inf

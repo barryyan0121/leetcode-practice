@@ -5,9 +5,7 @@ from typing import List
 
 
 class Solution:
-    def shortestPath(
-        self, n: int, edges: List[List[int]], labels: str, k: int
-    ) -> int:
+    def shortestPath(self, n: int, edges: List[List[int]], labels: str, k: int) -> int:
         if n == 1:
             return 0
         adj: list[list[tuple[int, int]]] = [[] for _ in range(n)]

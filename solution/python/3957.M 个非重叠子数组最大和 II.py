@@ -45,7 +45,7 @@ def _solve_max_m_subarrays(nums: list[int], m: int, l: int, r: int) -> int:
     val0, cnt0 = solve_with_penalty(0)
     if cnt0 == 0:
         # All valid subarrays have sum <= 0; must pick at least one
-        best = -10**30
+        best = -(10**30)
         dq: deque[int] = deque()
         for i in range(l, n + 1):
             j = i - l
